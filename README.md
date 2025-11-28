@@ -12,6 +12,9 @@ Usage:
 
 - Open `index.html` in your browser.
 - Buttons and keyboard both work. Keys supported: digits, `.`, `+ - * /`, `%`, `Enter` to evaluate, `Backspace` to delete, `Escape` to clear.
+ - Open `index.html` in your browser.
+ - Buttons and keyboard both work. Keys supported: digits, `.`, `+ - * /`, `%`, `Enter` to evaluate, `Backspace` to delete, `Escape` to clear.
+ - There's a "Show result in Ge'ez" toggle (enabled by default). When on, integer results will be displayed using Ethiopian Ge'ez numerals; the Arabic numeric result appears underneath for reference. Decimal results show the integer part in Ge'ez followed by the fractional part in Arabic digits.
 
 Open quickly from PowerShell (Windows):
 
